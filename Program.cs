@@ -24,13 +24,13 @@
 
             #region question3
 
-            StringBuilder sb = new StringBuilder();
+            //StringBuilder sb = new StringBuilder();
 
-            sb.Append("Book List");
-            sb.Append(" - Updated");
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
 
-            Console.WriteLine(sb.ToString());
-            #endregion
+            //Console.WriteLine(sb.ToString());
+            //#endregion
 
             #region question4
 
@@ -42,13 +42,22 @@
             #endregion
 
             #region question5
-            string title = "Clean Code";
-            int pages = 464;
+            //string title = "Clean Code";
+            //int pages = 464;
 
-            string result = "Book: " + title + ", Pages: " + pages;
+            //string result = "Book: " + title + ", Pages: " + pages;
 
-            Console.WriteLine(result);
+            //Console.WriteLine(result);
 
+            #endregion
+
+            #region question6
+            string title1 = "Clean Code";
+            int pages1 = 464;
+
+            string result1 = $"Book: {title1}, Pages: {pages1}";
+
+            Console.WriteLine(result1);
             #endregion
         }
 
