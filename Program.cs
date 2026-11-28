@@ -52,13 +52,24 @@
             #endregion
 
             #region question6
-            string title1 = "Clean Code";
-            int pages1 = 464;
+            //string title1 = "Clean Code";
+            //int pages1 = 464;
 
-            string result1 = $"Book: {title1}, Pages: {pages1}";
+            //string result1 = $"Book: {title1}, Pages: {pages1}";
 
-            Console.WriteLine(result1);
+            //Console.WriteLine(result1);
             #endregion
+
+            #region question7
+            string title = "Clean Code";
+            int pages = 464;
+
+            string result = string.Format("Book: {0}, Pages: {1}", title, pages);
+
+            Console.WriteLine(result);
+            #endregion
+
+
         }
 
 
