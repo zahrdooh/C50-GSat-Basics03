@@ -16,10 +16,10 @@
             #endregion
 
             #region question2
-            string str1 = "Clean Code";
-            string str2 = "Clean Code";
+            //string str1 = "Clean Code";
+            //string str2 = "Clean Code";
 
-            Console.WriteLine(ReferenceEquals(str1, str2));
+            //Console.WriteLine(ReferenceEquals(str1, str2));
             #endregion
 
             #region question3
@@ -61,12 +61,25 @@
             #endregion
 
             #region question7
-            string title = "Clean Code";
+            //string title = "Clean Code";
+            //int pages = 464;
+
+            //string result = string.Format("Book: {0}, Pages: {1}", title, pages);
+
+            //Console.WriteLine(result);
+            #endregion
+
+            #region question8
             int pages = 464;
 
-            string result = string.Format("Book: {0}, Pages: {1}", title, pages);
-
-            Console.WriteLine(result);
+            if (pages > 300)
+            {
+                Console.WriteLine("Long Book");
+            }
+            else
+            {
+                Console.WriteLine("Short Book");
+            }
             #endregion
 
 
