@@ -108,19 +108,33 @@
             //    default:
             //        Console.WriteLine("Never heard of it");
             //        break;
-            }
             #endregion
-        #region question11
-        int p = 464;
-        string sizeLabel = (p > 300) ? "Long Book" : "Short Book";
+        
+      
 
-        Console.WriteLine(sizeLabel);
+        #region question11
+        //int p = 464;
+        //string sizeLabel = (p > 300) ? "Long Book" : "Short Book";
+
+        //Console.WriteLine(sizeLabel);
 
         #endregion
 
+        #region question12
+        string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+         for (int i = 0; i<books.Length; i++)
+            {
+             Console.WriteLine((i + 1) + ". " + books[i]);
+          
+            }
+            #endregion
+
+
+
+
+        }
+
 
     }
-
-
-}
 }
