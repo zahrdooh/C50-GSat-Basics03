@@ -5,7 +5,12 @@
     {
         static void Main(string[] args)
         {
+
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            PrintFirstBook(books);
+
             #region question1
+
             //string title = "clean code";
 
             //string upperTitle = title.ToUpper();
@@ -110,8 +115,6 @@
             //        break;
             #endregion
 
-
-
             #region question11
             //int p = 464;
             //string sizeLabel = (p > 300) ? "Long Book" : "Short Book";
@@ -142,6 +145,7 @@
             //}
 
             #endregion
+
             #region question14
             //int i = 0;
 
@@ -152,6 +156,7 @@
             //}
             //while (i < 3);
             #endregion
+
             #region question15
             //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
 
@@ -160,6 +165,7 @@
             //    Console.WriteLine(book);
             //}
             #endregion
+
             #region question16
             //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
 
@@ -173,17 +179,30 @@
             //    Console.WriteLine(book);
             //}
             #endregion
-            #region question17
-            string[] Book = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
 
-            foreach (string book in Book)
+            #region question17
+            //string[] Book = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            //foreach (string book in Book)
+            //{
+            //    if (book == "The Pragmatic Programmer")
+            //    {
+            //        continue;
+            //    }
+
+            //    Console.WriteLine(book);
+            //}
+            #endregion
+
+            #region question18
+            static void PrintFirstBook(string[] books)
             {
-                if (book == "The Pragmatic Programmer")
+                if (books.Length == 0)
                 {
-                    continue;
+                    return;
                 }
 
-                Console.WriteLine(book);
+                Console.WriteLine(books[0]);
             }
             #endregion
 
@@ -193,7 +212,7 @@
 
 
 
-            }
+        }
 
 
     }
