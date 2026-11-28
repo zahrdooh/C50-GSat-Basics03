@@ -109,26 +109,40 @@
             //        Console.WriteLine("Never heard of it");
             //        break;
             #endregion
-        
-      
 
-        #region question11
-        //int p = 464;
-        //string sizeLabel = (p > 300) ? "Long Book" : "Short Book";
 
-        //Console.WriteLine(sizeLabel);
 
-        #endregion
+            #region question11
+            //int p = 464;
+            //string sizeLabel = (p > 300) ? "Long Book" : "Short Book";
 
-        #region question12
-        string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //Console.WriteLine(sizeLabel);
 
-         for (int i = 0; i<books.Length; i++)
-            {
-             Console.WriteLine((i + 1) + ". " + books[i]);
-          
-            }
             #endregion
+
+            #region question12
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            // for (int i = 0; i<books.Length; i++)
+            //    {
+            //     Console.WriteLine((i + 1) + ". " + books[i]);
+
+            //    }
+            #endregion
+
+            #region question13
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            int i = 0;
+
+            while (i < books.Length)
+            {
+                Console.WriteLine((i + 1) + ". " + books[i]);
+                i++;
+            }
+
+            #endregion
+
 
 
 
