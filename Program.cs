@@ -1,5 +1,6 @@
 ﻿namespace C50_GSat_Basics03
 {
+    using System.Text;
     internal class Program
     {
         static void Main(string[] args)
@@ -19,6 +20,16 @@
             string str2 = "Clean Code";
 
             Console.WriteLine(ReferenceEquals(str1, str2));
+            #endregion
+
+            #region question3
+
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append("Book List");
+            sb.Append(" - Updated");
+
+            Console.WriteLine(sb.ToString());
             #endregion
         }
     }
