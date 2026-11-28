@@ -34,13 +34,24 @@
 
             #region question4
 
-            StringBuilder sb1 = new StringBuilder();
-            sb1.Append("Book List");
-            sb1.Append(" - Updated");
-            sb1.Replace("Book List", "Library");
-            Console.WriteLine(sb1.ToString());
+            //StringBuilder sb1 = new StringBuilder();
+            //sb1.Append("Book List");
+            //sb1.Append(" - Updated");
+            //sb1.Replace("Book List", "Library");
+            //Console.WriteLine(sb1.ToString());
             #endregion
 
-           
+            #region question5
+            string title = "Clean Code";
+            int pages = 464;
+
+            string result = "Book: " + title + ", Pages: " + pages;
+
+            Console.WriteLine(result);
+
+            #endregion
+        }
+
+
     }
 }
