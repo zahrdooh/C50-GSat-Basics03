@@ -131,16 +131,26 @@
             #endregion
 
             #region question13
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
 
+            //int i = 0;
+
+            //while (i < books.Length)
+            //{
+            //    Console.WriteLine((i + 1) + ". " + books[i]);
+            //    i++;
+            //}
+
+            #endregion
+            #region question14
             int i = 0;
 
-            while (i < books.Length)
+            do
             {
-                Console.WriteLine((i + 1) + ". " + books[i]);
+                Console.WriteLine("Checking book...");
                 i++;
             }
-
+            while (i < 3);
             #endregion
 
 
