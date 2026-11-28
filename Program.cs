@@ -93,27 +93,34 @@
             #endregion
 
             #region question10
-            string title = "Refactoring";
+            //string title = "Refactoring";
 
-            switch (title)
-            {
-                case "Clean Code":
-                    Console.WriteLine("Great choice!");
-                    break;
+            //switch (title)
+            //{
+            //    case "Clean Code":
+            //        Console.WriteLine("Great choice!");
+            //        break;
 
-                case "Refactoring":
-                    Console.WriteLine("Nice pick!");
-                    break;
+            //    case "Refactoring":
+            //        Console.WriteLine("Nice pick!");
+            //        break;
 
-                default:
-                    Console.WriteLine("Never heard of it");
-                    break;
+            //    default:
+            //        Console.WriteLine("Never heard of it");
+            //        break;
             }
             #endregion
+        #region question11
+        int p = 464;
+        string sizeLabel = (p > 300) ? "Long Book" : "Short Book";
 
+        Console.WriteLine(sizeLabel);
 
-        }
+        #endregion
 
 
     }
+
+
+}
 }
