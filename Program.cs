@@ -161,13 +161,26 @@
             //}
             #endregion
             #region question16
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
 
-            foreach (string book in books)
+            //foreach (string book in books)
+            //{
+            //    if (book == "Refactoring")
+            //    {
+            //        break;
+            //    }
+
+            //    Console.WriteLine(book);
+            //}
+            #endregion
+            #region question17
+            string[] Book = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            foreach (string book in Book)
             {
-                if (book == "Refactoring")
+                if (book == "The Pragmatic Programmer")
                 {
-                    break;
+                    continue;
                 }
 
                 Console.WriteLine(book);
@@ -180,7 +193,7 @@
 
 
 
-        }
+            }
 
 
     }
