@@ -83,12 +83,31 @@
             #endregion
 
             #region question 9
-            int pages = 464;
-            bool isAvailable = true;
+            //int pages = 464;
+            //bool isAvailable = true;
 
-            if (pages > 300 && isAvailable == true)
+            //if (pages > 300 && isAvailable == true)
+            //{
+            //    Console.WriteLine("You can borrow this book");
+            //}
+            #endregion
+
+            #region question10
+            string title = "Refactoring";
+
+            switch (title)
             {
-                Console.WriteLine("You can borrow this book");
+                case "Clean Code":
+                    Console.WriteLine("Great choice!");
+                    break;
+
+                case "Refactoring":
+                    Console.WriteLine("Nice pick!");
+                    break;
+
+                default:
+                    Console.WriteLine("Never heard of it");
+                    break;
             }
             #endregion
 
