@@ -70,15 +70,25 @@
             #endregion
 
             #region question8
-            int pages = 464;
+            //int pages = 464;
 
-            if (pages > 300)
+            //if (pages > 300)
+            //{
+            //    Console.WriteLine("Long Book");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Short Book");
+            //}
+            #endregion
+
+            #region question 9
+            int pages = 464;
+            bool isAvailable = true;
+
+            if (pages > 300 && isAvailable == true)
             {
-                Console.WriteLine("Long Book");
-            }
-            else
-            {
-                Console.WriteLine("Short Book");
+                Console.WriteLine("You can borrow this book");
             }
             #endregion
 
