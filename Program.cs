@@ -143,15 +143,24 @@
 
             #endregion
             #region question14
-            int i = 0;
+            //int i = 0;
 
-            do
-            {
-                Console.WriteLine("Checking book...");
-                i++;
-            }
-            while (i < 3);
+            //do
+            //{
+            //    Console.WriteLine("Checking book...");
+            //    i++;
+            //}
+            //while (i < 3);
             #endregion
+            #region question15
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            foreach (string book in books)
+            {
+                Console.WriteLine(book);
+            }
+            #endregion
+
 
 
 
